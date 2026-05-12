@@ -1,7 +1,7 @@
 def calculate_mean(numbers):
     """Calculate the arithmetic mean of a list of numbers."""
     if not numbers:
-        return 0
+        return None
     return sum(numbers) / len(numbers)
 
 def calculate_std(numbers):
@@ -17,7 +17,7 @@ def calculate_median(numbers):
     sorted_nums = sorted(numbers)
     n = len(sorted_nums)
     if n == 0:
-        return 0
+        return None
     mid = n // 2
     if n % 2 == 0:
         return (sorted_nums[mid - 1] + sorted_nums[mid]) / 2
